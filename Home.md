@@ -1,4 +1,5 @@
 Welcome to the numix-wiki wiki!
 Also - Aποφις!
 
-[Numix Icon Themes](Numix-Icon-Themes)
+* [Icon Themes](Numix-Icon-Themes)
+* [GTK Themes](GTK-Themes)
