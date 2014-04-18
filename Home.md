@@ -6,4 +6,4 @@
 * [GTK Themes](GTK-Themes)
 
 
-[[numix-wiki/Joern/numix-brand-id.png]]
+[[http://github.com/numixproject/numix-wiki/Joern/numix-brand-id.png]]
