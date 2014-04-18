@@ -2,7 +2,7 @@ Places icons.
 Before:
 ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Gjorgi/Numix-folders/Screenshots/Screenshot%20from%202014-04-18%2022:17:00.png)
 After:
-https://raw.githubusercontent.com/numixproject/numix-wiki/master/Gjorgi/Numix-folders/Screenshots/Screenshot%20from%202014-04-18%2022:22:42.png
+![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Gjorgi/Numix-folders/Screenshots/Screenshot%20from%202014-04-18%2022:22:42.png)
 
 Rationale:
 Folks have mixed feeling about the old ones and what is much more important to me the old ones look kind dull. The new ones are more colourful and vivid, however:
