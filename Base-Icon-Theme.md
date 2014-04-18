@@ -8,7 +8,7 @@ After:
 Rationale:
 Folks have mixed feeling about the old ones and what is much more important to me the old ones look kinda dull. The new ones are more colourful and vivid, however:
 * We may need to make the colours a bit darker;
-* Add some shadows / ouline so they won't mess with Unity's Dash/Launcher (also see [Dat Ubuntu Thang](Ubuntu-Support))
+* Add some shadows / outline so they won't mess with Unity's Dash/Launcher (also see [Dat Ubuntu Thang](Ubuntu-Support))
 
 Feedback goes here:
 
