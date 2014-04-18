@@ -1,6 +1,6 @@
 # Welcome to the Numix Wiki! 
 ## This place is under construction!!!
-### Also - Aποφι
+### Also - Aποφις
 
 * [Icon Themes](Numix-Icon-Themes)
 * [GTK Themes](GTK-Themes)
