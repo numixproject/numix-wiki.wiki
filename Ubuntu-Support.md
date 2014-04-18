@@ -1,0 +1,1 @@
+Here goes everything that makes problems ONLY in Ubuntu, so we can validate if its worth to make special Ubuntu support and how to approach it.
