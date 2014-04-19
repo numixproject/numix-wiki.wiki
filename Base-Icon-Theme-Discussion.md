@@ -1,3 +1,4 @@
+Back to [Base Icon Theme](Base-Icon-Theme)
 ## Places icons
 Before:
 ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Gjorgi/Numix-folders/Screenshots/Screenshot%20from%202014-04-18%2022:17:00.png)
