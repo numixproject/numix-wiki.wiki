@@ -8,6 +8,7 @@ Please go [here](Base-Icon-Theme-Discussion) for Discussion
 * Light Status Icons
 * Dark Status Icons
 * ...and Symbolics
+
 ## Mimetypes
 ## Actions
 ## Categories
