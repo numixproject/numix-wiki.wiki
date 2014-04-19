@@ -15,3 +15,5 @@ These are Icons we can use:
 [[https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/eog3.png]]
 [[https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/ristretto.png]]
 [[https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/shotwell.png]]
+[[https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/f-spot.png]]
+[[https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/f-spot-old.png]]
