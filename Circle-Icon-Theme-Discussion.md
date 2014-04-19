@@ -30,6 +30,41 @@ So what's special about Image Viewer Apps? Usually they only have the purpose of
 
 Image Library Apps should have something to indicate several photos...where possible we should try to use the original Icon (f.e. F-Spot)
 
-Icons we can use choose from:
+#### Icons we can use choose from:
 
-Icons that have to be changed:
+Current eog icon:
+![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/eog.png)
+
+Alternative eog icon:
+![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/eog-alt.png)
+
+Current f-spot icon:
+![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/f-spot.png)
+
+Alternative f-spot icon:
+![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/f-spot-alt.png)
+
+Current Gthumb icon:
+![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/gthumb.png)
+
+Alternative gtumb icon:
+![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/gthumb-alt.png)
+
+#### Icons that have to be changed:
+
+Foto:
+![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/Foto.png)
+
+Risretto:
+![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/risretto.png)
+
+Viewnior:
+![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/viewnior.png)
+
+#### Icons that are OK:
+
+Darktable:
+![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/darktable.png)
+
+Shotwell:
+![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/shotwell.png)
