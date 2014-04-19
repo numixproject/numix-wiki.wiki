@@ -21,7 +21,7 @@ Add an image here for the Palette
 
 So what's special about Image Viewer Apps? Usually they only have the purpose of looking at a single item, so the logo should probably contain just a single imgage.
 
-### These are Image Library Apps that need an Icon
+### Image Library Apps
 * F-Spot (has a not THAT bad icon, however it is far from the original icon. -gk.)
 * Gnome Photos (NEEDS its own icon, the current one is a symlink to eog. -gk)
 * Darktable (has a nice icon. -jk)
