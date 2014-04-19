@@ -10,7 +10,7 @@ So whats special about Image Viewer Apps? Usually they only have the purpose of 
 ### These are Image Library Apps that need an Icon
 * F-Spot
 * Gnome Photos
-* Darktable ??
+* Darktable (has a nice icon)
 * Ristretto ??
 
 Image Library Apps should have something to indicate several photos...where possible we shoud try to use the original Icon (f.e. F-Spot)
