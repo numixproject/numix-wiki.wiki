@@ -1,8 +1,13 @@
-# Welcome to the Numix Wiki! 
-## This place is under construction!!!
-### Also - Aποφις
+## Welcome to the Numix Wiki! 
+This place is under construction
 
-* [Icon Themes](Numix-Icon-Themes)
+
+##Icon Themes
+* [Numix Base Theme](Base-Icon-Theme)
+* [Numix Circle Theme](Circle-Icon-Theme)
+* [Numix Square Theme](Square-Icon-Theme)
+
+##GTK Themes
 * [GTK Themes](GTK-Themes)
 
 
