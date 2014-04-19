@@ -1,3 +1,11 @@
+## ICon Guidelines
+We really need to work out those, right now we DO have a sort of Guidelines, bu it gets broken by just SO any Icons its ridiculous, some icons use a picto, some use a picto with shadow, some use several elements and 3d-ishness, some are completely flat, we have to develop a style guide based on what we have done so far and what looks really good and what doesnt so much.
+
+## Color Palette
+The color palette should provide a base for colors, its not set in stone, we can always derive from the original colors, but re-using it as much as posible will add a common overall fell to the Icons
+
+Add an image here for the Palette
+
 ## Lets sort out Image Viewer Icons
 
 ### These are Image Viewer Apps that need an Icon 
