@@ -14,8 +14,12 @@ Folks have mixed feeling about the old ones and what is much more important to m
 
 
 
+***
+
+
 ## Devices Icons
 [[https://github.com/numixproject/numix-wiki/raw/master/Joern/numix_devices_preview.png]]
+
 ### Feedback:
 * Needs Outlines (just for [Ubuntu?](Ubuntu-Support))
     * something
