@@ -39,11 +39,6 @@ Image Library Apps should have something to indicate several photos...where poss
 | eog |![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/eog.png)|![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/eog-alt.png) ||
 | f-spot | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/f-spot.png) | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/f-spot-alt.png)||
 | Gthumb | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/gthumb.png) | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/gthumb-alt.png) ||
-
-#### Icons that have to be changed:
-
-| Application | Current Icon | Gjorgi  Proposed  | Joern Proposed |
-|:------------|:------------:|:-------------:|:------------------:|
 | Foto | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/Foto.png) | ||
 |Risretto | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/risretto.png) | ||
 |Viewnior | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/viewnior.png) | ||
