@@ -34,11 +34,11 @@ Image Library Apps should have something to indicate several photos...where poss
 
 #### Icons we can use choose from:
 
-Current eog icon:
-![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/eog.png)
+|Application|Current Icon|Proposed Icon|
+|:-------|:-----------:|:-------------:|
+| eog |![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/eog.png) |
+![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/eog-alt.png) |
 
-Alternative eog icon:
-![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/eog-alt.png)
 
 Current f-spot icon:
 ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/f-spot.png)
