@@ -36,7 +36,7 @@ Image Library Apps should have something to indicate several photos...where poss
 
 |Application|Current Icon|Gjorgi Proposed | Joern Proposed |
 |:-------|:-----------:|:-------------:|:-----------------:|
-| eog |![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/eog.png)|![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/eog-alt.png) ||
+| eog |![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/eog.png)||![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/eog-alt.png) NOT proposed, just keeping it here, so we won't loose it.|
 | f-spot | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/f-spot.png) || ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/f-spot-alt.png) |
 | Gthumb | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/gthumb.png) || ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/gthumb-alt.png) |
 | Foto | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/Foto.png) | ||
