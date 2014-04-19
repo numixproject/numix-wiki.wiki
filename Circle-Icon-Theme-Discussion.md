@@ -1,7 +1,7 @@
 ## Icon Guidelines
 * We really need to work out those, right now we DO have a sort of Guideline, but it gets broken by just SO many Icons its ridiculous, some icons use a picto, some use a picto with shadow, some use several elements and 3d-ishness, some are completely flat, we have to develop a style guide based on what we have done so far and what looks really good and what doesn't so much. -jk-
 * The icons that use that stylish long drop shadow? Yeah those need to go, we are not following styles, were making them. -jk-
-* The Guidelines should apply for the Base Theme and Square as well -jk-
+* The Guidelines should apply for the Base Theme and Square as well. -jk-
 
 
 ## Color Palette
@@ -12,21 +12,22 @@ Add an image here for the Palette
 
 ## Lets sort out Image Viewer Icons
 
-### These are Image Viewer Apps that need an Icon 
-* Eog
-* gthumb ? Is this an Image Viewer?
-* gpicview ?     ||
-* Shotwell (is also a kind of editor, but less so)
+### Image Viewer Apps
+* Eog (has a not THAT bad icon -gk.)
+* gthumb (has a not THAT bad icon -gk.)
+* gpicview (NEEDS its own icon, the current one is a symlink to eog. -gk)
+* Shotwell (is also a kind of editor, but less so. - jk) (isn't it a gallery app? - gk) (Also - it has very good icon. -gk)
+* Risretto (has a bad-ish icon. -gk)
+* Viewnoir (has a terrible icon, because it is a copy of the original, which is just as bad. - gk)
 
-So whats special about Image Viewer Apps? Usually they only have the purpose of looking at a single item, so the logo should probably contain just a single imgage.
+So what's special about Image Viewer Apps? Usually they only have the purpose of looking at a single item, so the logo should probably contain just a single imgage.
 
 ### These are Image Library Apps that need an Icon
-* F-Spot
-* Gnome Photos
+* F-Spot (has a not THAT bad icon, however it is far from the original icon. -gk.)
+* Gnome Photos (NEEDS its own icon, the current one is a symlink to eog. -gk)
 * Darktable (has a nice icon)
-* Ristretto ??
 
-Image Library Apps should have something to indicate several photos...where possible we shoud try to use the original Icon (f.e. F-Spot)
+Image Library Apps should have something to indicate several photos...where possible we should try to use the original Icon (f.e. F-Spot)
 
 These are Icons we can use:
 
