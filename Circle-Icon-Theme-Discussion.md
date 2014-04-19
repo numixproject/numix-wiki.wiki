@@ -34,11 +34,11 @@ Image Library Apps should have something to indicate several photos...where poss
 
 #### Icons we can use choose from:
 
-|Application|Current Icon|Proposed Icon|
-|:-------|:-----------:|:-------------:|
-| eog |![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/eog.png)|![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/eog-alt.png) |
-| f-spot | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/f-spot.png) | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/f-spot-alt.png)|
-| Gthumb | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/gthumb.png) | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/gthumb-alt.png) |
+|Application|Current Icon|Gjorgi Proposed | Joern Proposed |
+|:-------|:-----------:|:-------------:|:-----------------:|
+| eog |![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/eog.png)|![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/eog-alt.png) ||
+| f-spot | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/f-spot.png) | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/f-spot-alt.png)||
+| Gthumb | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/gthumb.png) | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/gthumb-alt.png) ||
 
 #### Icons that have to be changed:
 
