@@ -42,7 +42,7 @@ Image Library Apps should have something to indicate several photos...where poss
 | Foto | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/Foto.png) | ||
 |Risretto | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/risretto.png) | ||
 |Viewnior | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/viewnior.png) | ||
-|Gnome Photos||![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/f-spot.png) |![](https://github.com/numixproject/numix-wiki/blob/master/Joern/image-viewer-icons/gnome-photos.png)|
+|Gnome Photos||![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/f-spot.png) |![](https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/gnome-photos.png)|
 |GPicView||![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/gthumb.png) ||
 
 #### Icons that are OK:
