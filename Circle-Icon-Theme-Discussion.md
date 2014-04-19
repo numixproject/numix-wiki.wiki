@@ -19,9 +19,9 @@ These are Icons we can use:
 
 [[https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/Foto.png]]
 
-[[https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/eog.png]]
+[[https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/eog.png]]single image
 
-[[https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/eog2.png]]
+[[https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/eog2.png]]multiple images
 
 [[https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/eog3.png]]
 
