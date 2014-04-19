@@ -1,11 +1,16 @@
 ## Lets sort out Image Viewer Icons
 
-These are Image Viewer Apps that need an Icon 
-* bla
-* bla
+### These are Image Viewer Apps that need an Icon 
+* Eog
+* gthumb ??
+* Shotwell
 
-These are Image Library Apps that need an Icon
 
+### These are Image Library Apps that need an Icon
+* F-Spot
+* Gnome Photos
+* Darktable ??
+* Ristretto ??
 
 These are Icons we can use:
 
