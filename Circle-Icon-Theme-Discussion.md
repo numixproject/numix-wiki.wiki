@@ -30,20 +30,6 @@ So what's special about Image Viewer Apps? Usually they only have the purpose of
 
 Image Library Apps should have something to indicate several photos...where possible we should try to use the original Icon (f.e. F-Spot)
 
-These are Icons we can use:
+Icons we can use choose from:
 
-[[https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/eog.png]]single image
-
-[[https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/eog2.png]]multiple images
-I think this should be our base for multiple Images
-
-[[https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/eog3.png]]single image
-And this should be the base for image viewers
-
-[[https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/ristretto.png]]multiple
-
-[[https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/shotwell.png]]multiple
-
-[[https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/f-spot.png]]F-Spot
-
-[[https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/f-spot-old.png]]
+Icons that have to be changed:
