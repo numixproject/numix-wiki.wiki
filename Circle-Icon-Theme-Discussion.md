@@ -22,8 +22,10 @@ These are Icons we can use:
 [[https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/eog.png]]single image
 
 [[https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/eog2.png]]multiple images
+I think this should be our base for multiple Images
 
 [[https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/eog3.png]]single image
+And this should be the base for image viewers
 
 [[https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/ristretto.png]]multiple
 
