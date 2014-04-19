@@ -37,13 +37,13 @@ Image Library Apps should have something to indicate several photos...where poss
 |Application|Current Icon|Gjorgi Proposed | Joern Proposed |
 |:-------|:-----------:|:-------------:|:-----------------:|
 | eog |![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/eog.png)||![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/eog-alt.png) NOT proposed, just keeping it here, so we won't loose it.|
-| f-spot | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/f-spot.png) || ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/f-spot-alt.png) |
-| Gthumb | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/gthumb.png) || ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/gthumb-alt.png) |
+| f-spot | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/f-spot-alt.png)|||
+| Gthumb | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/gthumb-alt.png) |||
 | Foto | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/Foto.png) | ||
 |Risretto | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/risretto.png) | ||
 |Viewnior | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/viewnior.png) | ||
-|Gnome Photos||![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/f-spot.png) |![](https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/gnome-photos.png) Can we have this on a slightly more vivid and less dark purple background? -gk.|
-|GPicView||![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/gthumb.png) ||
+|Gnome Photos|![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/f-spot.png) ||![](https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/gnome-photos.png) Can we have this on a slightly more vivid and less dark purple background? -gk.|
+|GPicView|![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/gthumb.png) |||
 
 #### Icons that are OK:
 
