@@ -2,8 +2,9 @@
 
 ### These are Image Viewer Apps that need an Icon 
 * Eog
-* gthumb ??
-* Shotwell
+* gthumb ? Is this an Image Viewer?
+* gpicview ?     ||
+* Shotwell (is also a kind of editor, but less so)
 
 So whats special about Image Viewer Apps? Usually they only have the purpose of looking at a single item, so the logo should probably contain just a single imgage.
 
