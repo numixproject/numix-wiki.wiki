@@ -11,9 +11,11 @@ Folks have mixed feeling about the old ones and what is much more important to m
 * We may need to make the colours a bit darker;
 * Add some shadows / outline so they won't mess with Unity's Dash/Launcher (also see [Dat Ubuntu Thang](Ubuntu-Support))
 ### Feedback:
-** Need Outlines (just for [Ubuntu?](Ubuntu-Support)
+
 
 
 ## Devices Icons
 [[https://github.com/numixproject/numix-wiki/raw/master/Joern/numix_devices_preview.png]]
 ### Feedback:
+
+** Need Outlines (just for [Ubuntu?](Ubuntu-Support)
