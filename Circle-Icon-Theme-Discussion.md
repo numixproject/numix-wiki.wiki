@@ -12,6 +12,8 @@ Add an image here for the Palette
 
 ## Lets sort out Image Viewer Icons
 
+Please note, simply because an icon is currently usef as f-spot now, doesn't mean it can't become gnome-photos one and f-spot to get a different ones. We just have to pick the prettiest icons.
+
 ### Image Viewer Apps
 * Eog (has a not THAT bad icon -gk.)
 * gthumb (has a not THAT bad icon -gk.)
