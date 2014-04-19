@@ -42,11 +42,10 @@ Image Library Apps should have something to indicate several photos...where poss
 
 #### Icons that have to be changed:
 
-Foto:
-![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/Foto.png)
-
-Risretto:
-![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/risretto.png)
+| Application | Current Icon | Proposed Icon |
+|:------------|:------------:|:-------------:|
+| Foto | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/Foto.png) | |
+|Risretto | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/risretto.png) | |
 
 Viewnior:
 ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/viewnior.png)
