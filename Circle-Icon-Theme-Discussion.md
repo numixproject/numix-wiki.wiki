@@ -16,19 +16,19 @@ _Please note, simply because an icon is currently usef as f-spot now, doesn't me
 
 ### Image Viewer Apps
 * Eog (has a not THAT bad icon -gk.)
-* gpicview (NEEDS its own icon, the current one is a symlink to eog. -gk)
+* gpicview (could sue better. -gk)
 * Risretto (has a bad-ish icon. -gk)
 * Viewnoir (has a terrible icon, because it is a copy of the original, which is just as bad. - gk)
 
 So what's special about Image Viewer Apps? Usually they only have the purpose of looking at a single item, so the logo should probably contain just a single imgage.
 
 ### Image Library Apps
-* F-Spot (has a not THAT bad icon, however it is far from the original icon. -gk.)
-* Gnome Photos (NEEDS its own icon, the current one is a symlink to eog. -gk)
+* F-Spot (could use better coloured icon. -gk)
+* Gnome Photos (Could use better icon. -gk)
 * Darktable (has a nice icon. -jk)
 * Shotwell (is also a kind of editor, but less so. - jk) (isn't it a gallery app? - gk) (Also - it has very good icon. -gk)
 * Foto (has a terrible icon, because it is a copy of the original, which is just as bad. - gk)
-* gthumb (has a not THAT bad icon -gk.)
+* gthumb (has a nice icon. -gk)
 
 Image Library Apps should have something to indicate several photos...where possible we should try to use the original Icon (f.e. F-Spot)
 
