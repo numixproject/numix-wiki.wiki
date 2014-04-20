@@ -32,7 +32,7 @@ So what's special about Image Viewer Apps? Usually they only have the purpose of
 
 Image Library Apps should have something to indicate several photos...where possible we should try to use the original Icon (f.e. F-Spot)
 
-#### Icons we can use choose from:
+## Icons we Want to change
 
 |Application|Current Icon|Gjorgi Proposed | Joern Proposed |
 |:-------|:-----------:|:-------------:|:-----------------:|
@@ -44,11 +44,5 @@ Image Library Apps should have something to indicate several photos...where poss
 |Viewnior | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/viewnior.png) | ||
 |Gnome Photos|![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/f-spot.png) ||![](https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/gnome-photos.png) Can we have this on a slightly more vivid and less dark purple background? -gk.|
 |GPicView|![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/gthumb.png) |||
-
-#### Icons that are OK:
-
-Darktable:
-![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/darktable.png)
-
-Shotwell:
-![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/shotwell.png)
+| Darktable | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/darktable.png)||maybe make it a bit more vivid|
+| Shotwell | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/shotwell.png) || not sure about this, maybe this fits another app better and we make a new one for this, lets see...|
