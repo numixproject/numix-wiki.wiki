@@ -11,8 +11,6 @@
 For now just taken from the Solarized Color Palette cause we also use it for Action Icons
 [[https://github.com/numixproject/numix-wiki/raw/master/Joern/numix-color-palette.png]]
 
-Add an image here for the Palette
-
 ## Lets sort out Image Viewer Icons
 
 _Please note, simply because an icon is currently usef as f-spot now, doesn't mean it can't become gnome-photos one and f-spot to get a different ones. We just have to pick the prettiest icons._
@@ -35,7 +33,9 @@ So what's special about Image Viewer Apps? Usually they only have the purpose of
 
 Image Library Apps should have something to indicate several photos...where possible we should try to use the original Icon (f.e. F-Spot)
 
-## Icons we Want to change
+## Icons we want to change
+
+NOTE: Only remove Icons from the List if they are settled to a design and are already synched with Square!
 
 |Application|Current Icon|Gjorgi Proposed | Joern Proposed |
 |:-------|:-----------:|:-------------:|:-----------------:|
