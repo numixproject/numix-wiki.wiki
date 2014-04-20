@@ -39,7 +39,7 @@ NOTE: Only remove Icons from the List if they are settled to a design and are al
 
 |Application|Current Icon|Gjorgi Proposed | Joern Proposed |
 |:-------|:-----------:|:-------------:|:-----------------:|
-| eog |![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/eog.png) We ought adding gradient to the background. -gk||![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/eog-alt.png) NOT proposed, just keeping it here, so we won't loose it.-gk-  Why not proposed?It goes really good with the shotwell and gthumb icon -jk-|
+| eog |![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/eog.png) We ought adding gradient to the background. -gk||![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/eog-alt.png) NOT proposed, just keeping it here, so we won't loose it. -gk-  Why not proposed?It goes really good with the shotwell and gthumb icon. -jk- Because it has a second frame around the first that implies a gallery app and not a image viewer. And even if we remove that frame, I would rather have vivid and cheerful coloured eog icon. -gk- |
 | f-spot | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/f-spot-alt.png) Can we have less loo blue background? Actually a better colouring for the entire icon would be even better. -gk|| Im gonna redo this one today..|
 | Gthumb | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/gthumb-alt.png) |||
 | Foto | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/Foto.png) | ||
