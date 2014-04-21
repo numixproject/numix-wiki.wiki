@@ -8,7 +8,8 @@
 * The color palette should provide a base for colors, it's not set in stone, we can always derive from the original colors, but re-using it as much as possible will add a common overall feel to the Icons. -jk-
 * The palette should of course be re-used for the base-icon-theme and square since it inherits the designs from circle and vice-versa. -jk-
 
-For now just taken from the Solarized Color Palette cause we also use it for Action Icons
+Solarized Color Palette for the Base Icon Theme
+Numix colors for GTK & Shell Theming
 [[https://github.com/numixproject/numix-wiki/raw/master/Joern/numix-color-palette.png]]
 
 ## Lets sort out Image Viewer Icons
