@@ -47,7 +47,7 @@ NOTE: Only remove Icons from the List if they are settled to a design and are al
 | Foto | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/Foto.png) | ||
 |Risretto | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/risretto.png) | ||
 |Viewnior | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/viewnior.png) | ||
-|Gnome Photos|![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/f-spot.png) ||![](https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/gnome-photos.png) Can we have this on a slightly more vivid and less dark purple background? -gk.|
+|Gnome Photos|![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/f-spot.png) ||![](https://github.com/numixproject/numix-wiki/raw/master/Joern/image-viewer-icons/gnome-photos.png) Like this? -jk-|
 |GPicView|![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/gthumb.png) |||
 | Darktable | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/darktable.png)||maybe make it a bit more vivid|
 | Shotwell | ![](https://raw.githubusercontent.com/numixproject/numix-wiki/master/Joern/image-viewer-icons/shotwell.png) || not sure about this, maybe this fits another app better and we make a new one for this, lets see...|
