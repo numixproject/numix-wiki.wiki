@@ -10,6 +10,7 @@
 
 * Solarized Color Palette for the Base Icon Theme
 * Numix colors for GTK & Shell Theming
+
 [[https://github.com/numixproject/numix-wiki/raw/master/Joern/numix-color-palette.png]]
 
 ## Lets sort out Image Viewer Icons
