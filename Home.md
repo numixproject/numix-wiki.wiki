@@ -1,4 +1,4 @@
-## Welcome to the Numix Wiki! 
+_Welcome to the Numix Wiki!_ 
 
 [[http://github.com/numixproject/numix-wiki/raw/master/Joern/numix-brand-id.png]]
 
