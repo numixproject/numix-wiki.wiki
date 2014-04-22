@@ -12,6 +12,7 @@ _Welcome to the Numix Wiki! Please read the [Wiki Rules](Wiki-Rules) before addi
 
 ## GTK & Shell Themes
 * [GTK Themes](GTK-Themes)
+    * [Numix Dark GTK Theme](GTK-Themes#Numix-Dark-GTK-Themes)
 * [Gnome Shell Theme](Gnome-Shell-Theme)
 
 
