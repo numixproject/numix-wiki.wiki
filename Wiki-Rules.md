@@ -8,5 +8,5 @@ So as to not clutter the Wiki let's set some rules about adding images and stuff
 
 ## TODO:
 
-*Remove the Team Folders cause they are unneeded, we sort by pages of Wiki
-*Fix up links that will break during the transition
+* Remove the Team Folders cause they are unneeded, we sort by pages of Wiki
+* Fix up links that will break during the transition
