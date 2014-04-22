@@ -13,7 +13,7 @@
 ## GTK & Shell Themes
 * [GTK Themes](GTK-Themes)
 * [Gnome Shell Theme](Gnome-Shell-Theme)
-* [Numix License](Numix-Licensea)
+* [Numix License](Numix-License)
 
 ## Miscellaneous
 * [Website](Website)
