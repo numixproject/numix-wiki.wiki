@@ -13,8 +13,9 @@
 ## GTK & Shell Themes
 * [GTK Themes](GTK-Themes)
 * [Gnome Shell Theme](Gnome-Shell-Theme)
-* [Numix License](Numix-License)
+
 
 ## Miscellaneous
 * [Website](Website)
 * [Request an Icon or report a Bug](Bug-Reporting)
+* [Numix License](Numix-License)
