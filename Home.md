@@ -15,4 +15,5 @@
 * [Gnome Shell Theme](Gnome-Shell-Theme)
 
 ## Miscellaneous
+* [Website](Website)
 * [Request an Icon or report a Bug](Bug-Reporting)
