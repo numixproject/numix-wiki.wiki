@@ -13,3 +13,6 @@
 ## GTK & Shell Themes
 * [GTK Themes](GTK-Themes)
 * [Gnome Shell Theme](Gnome-Shell-Theme)
+
+## Miscellaneous
+* [Request an Icon or report a Bug](Bug-Reporting)
