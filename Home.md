@@ -5,7 +5,7 @@
 ## Icon Themes
 * [Icon Guidelines](Icon-Guidelines)
     * [Base Icon Theme](Base-Icon-Theme)
-    * [Shine Icon Theme]
+    * [Shine Icon Theme](Shine-Icon-Theme)
     * [Circle Icon Theme](Circle-Icon-Theme)
     * [Square Icon Theme](Square-Icon-Theme)
     * [Hexagon Icon Theme](Hexagon-Icon-Theme)
