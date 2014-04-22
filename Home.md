@@ -1,4 +1,4 @@
-_Welcome to the Numix Wiki!_ 
+_Welcome to the Numix Wiki! Please read the [Wiki Rules](Wiki-Rules) before adding stuff_ 
 
 [[http://github.com/numixproject/numix-wiki/raw/master/Joern/numix-brand-id.png]]
 
@@ -16,6 +16,7 @@ _Welcome to the Numix Wiki!_
 
 
 ## Miscellaneous
+* [Products](Products)
 * [Website](Website)
 * [Request an Icon or report a Bug](Bug-Reporting)
 * [Numix License](Numix-License)
